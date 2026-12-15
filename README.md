@@ -45,15 +45,6 @@
 
 ---
 
-### 🚀 Latest Progress · 最新进展
-
-- **2026.12** · [**xiaohongshu-tools**](https://github.com/ZhuJD-China/xiaohongshu-tools) — Xiaohongshu (RedNote) web API wrapper with **fully local request signing**: no browser, no CDP; 11 read-only endpoints verified, QR-code login, and 51 offline tests.
-- **2026.11** · [**观澜阁 The Zhu Journal**](https://zhujd-china.github.io/) — Personal site relaunched on GitHub Pages: notes on data science, AI and computation.
-- **2026.08** · [**3DWoodCount**](https://github.com/ZhuJD-China/3DWoodCount) — Multi-camera 3D log detection, counting, minor-diameter measurement and point-cloud reconstruction with CUDA / TensorRT.
-- **2026.08** · [**EfficientAD**](https://github.com/ZhuJD-China/EfficientAD) — Reproducible industrial anomaly-detection pipeline: training, evaluation, heatmap inference and ONNX deployment.
-
----
-
 ### 🛰️ Frontier Models · 前沿模型
 
 <p>
